@@ -1,0 +1,5 @@
+{
+  "name": "Coffee NFC Connect",
+  "description": "A digital coffee shop poster and menu designed to be launched via NFC tags, featuring built-in NFC writing tools and AI-powered recommendations.",
+  "requestFramePermissions": []
+}
